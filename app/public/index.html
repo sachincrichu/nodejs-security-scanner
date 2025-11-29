@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Secure Scanner — Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-light px-3">
+  <a class="navbar-brand" href="#">Secure Scanner</a>
+  <div class="ms-auto d-flex align-items-center">
+    <div class="form-check form-switch me-3">
+      <input class="form-check-input" type="checkbox" id="darkModeToggle">
+      <label class="form-check-label" for="darkModeToggle">Dark mode</label>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-4">
+  <div class="row g-3">
+    <div class="col-lg-5">
+      <div class="card p-3">
+        <h5>Start New Scan</h5>
+        <form id="scanForm" class="mt-2">
+          <div class="mb-2">
+            <input class="form-control" id="targetUrl" placeholder="http://juice-shop:3000" required>
+          </div>
+          <button class="btn btn-primary w-100" type="submit">Start Scan</button>
+          <div id="scanMessage" class="mt-2 small text-muted"></div>
+        </form>
+      </div>
+
+      <div class="card mt-3 p-3">
+        <h6>Filter / Search</h6>
+        <div class="mb-2">
+          <input id="searchInput" class="form-control" placeholder="Search by URL or status"/>
+        </div>
+        <div class="d-flex gap-2">
+          <select id="pageSize" class="form-select w-50">
+            <option value="5">5 per page</option>
+            <option value="10" selected>10 per page</option>
+            <option value="20">20 per page</option>
+          </select>
+          <button id="refreshBtn" class="btn btn-outline-secondary">Refresh</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-7">
+      <div class="card p-3">
+        <h5>Previous Scans</h5>
+
+        <div class="table-responsive">
+          <table class="table table-sm table-hover mt-2">
+            <thead class="table-light">
+              <tr>
+                <th>Scan ID</th>
+                <th>Target</th>
+                <th>Status</th>
+                <th>Progress</th>
+                <th>View</th>
+              </tr>
+            </thead>
+            <tbody id="scanTableBody"></tbody>
+          </table>
+        </div>
+
+        <nav>
+          <ul class="pagination" id="pagination"></ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

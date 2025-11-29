@@ -1,0 +1,21 @@
+<policy>
+  <scanners>
+    <scanner id="40000" enabled="true" strength="MEDIUM"/>
+    <scanner id="40012" enabled="true" strength="MEDIUM"/>
+    <scanner id="40016" enabled="true" strength="MEDIUM"/>
+    <scanner id="40018" enabled="true" strength="MEDIUM"/>
+    <scanner id="40019" enabled="true" strength="MEDIUM"/>
+
+    <scanner id="40018" enabled="true" strength="LOW"/>
+    <scanner id="90018" enabled="true" strength="LOW"/>
+
+    <scanner id="90027" enabled="false"/>
+    <scanner id="90026" enabled="false"/>
+
+    <scanner id="40024" enabled="false"/>
+    <scanner id="40025" enabled="false"/>
+    <scanner id="40026" enabled="false"/>
+
+    <scanner id="90034" enabled="false"/>
+  </scanners>
+</policy>

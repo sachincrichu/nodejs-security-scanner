@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policy version="3">
+  <scanners>
+  </scanners>
+  <policyitems>
+    <item id="0" threshold="Medium" strength="Medium"/>
+  </policyitems>
+  <alertfilters/>
+</policy>
