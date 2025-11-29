@@ -150,6 +150,20 @@ docker-compose restart app
 - No exploit or destructive payloads used
 - Data confidentiality maintained
 
+## Screenshots
+
+- Secure Scanner UI
+<img width="3456" height="1774" alt="chrome-capture-2025-11-27 (1)" src="https://github.com/user-attachments/assets/26111bb8-74f3-4f00-abfd-d0c5a8acd852" />
+<img width="3456" height="1774" alt="chrome-capture-2025-11-28 (3)" src="https://github.com/user-attachments/assets/d5d394ce-d948-4a34-8c06-ee604ce0dfc6" />
+- Secure Scanner final report export as pdf & csv
+<img width="1459" height="932" alt="Screenshot 2025-11-29 at 11 51 38 AM" src="https://github.com/user-attachments/assets/92346fb9-5061-4343-8d88-26d4c8f3d2fc" />
+<img width="1728" height="886" alt="Screenshot 2025-11-29 at 11 50 17 AM" src="https://github.com/user-attachments/assets/5a3324c2-68e7-4f4e-b4e5-00764180eec8" />
+- OWASP Juice Shop
+<img width="3456" height="1774" alt="chrome-capture-2025-11-28 (2)" src="https://github.com/user-attachments/assets/b58539b2-0ec7-458f-a2b3-3bab3ceebecb" />
+
+
+
+
 ## License
 
 Academic project for IGNOU MSCIS MSEP-038
